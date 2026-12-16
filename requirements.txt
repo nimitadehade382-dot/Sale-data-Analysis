@@ -1,5 +1,6 @@
-streamlit
-pandas
-numpy
+streamlit>=1.40
+pandas>=2.3.3
+numpy>=2.3.3
 matplotlib
 seaborn
+pillow>=11.2.1
